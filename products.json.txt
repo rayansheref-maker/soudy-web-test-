@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "مسحوق غسيل أوتوماتيك (5 كجم)",
+        "price": 180,
+        "image": "assets/product1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "سائل غسيل الأطباق (1 ليتر)",
+        "price": 35,
+        "image": "assets/product2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "مُطهر ومُعقم أرضيات (3 ليتر)",
+        "price": 65,
+        "image": "assets/product3.jpg"
+    },
+    {
+        "id": 4,
+        "name": "منظف زجاج وملمّع (500 مل)",
+        "price": 25,
+        "image": "assets/product4.jpg"
+    }
+]
