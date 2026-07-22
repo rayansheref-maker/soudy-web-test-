@@ -92,6 +92,7 @@
             background-color: #006666;
         }
 
+        /* Cart Summary Drawer */
         .cart-summary {
             background: white;
             border-top: 2px solid #008080;
@@ -140,12 +141,13 @@
     </div>
 
     <script>
-        const whatsappNumber = "201000000000"; // اكتب رقم الواتساب الخاص بالمتجر
+        // رقم الواتساب المخصص لاستقبال الطلبات (اكتب الرقم بكود الدولة بدون +)
+        const whatsappNumber = "201000000000"; 
 
         let products = [];
         let cart = [];
 
-        // جلب البيانات من ملف JSON
+        // جلب المنتجات من ملف JSON
         async function loadProducts() {
             try {
                 const response = await fetch('products.json');
@@ -157,11 +159,11 @@
             } catch (error) {
                 console.error('Error loading products:', error);
                 document.getElementById('products').innerHTML = 
-                    '<p style="text-align:center; width:100%; grid-column: 1 / -1; color: red;">حدث خطأ أثناء تحميل المنتجات. يرجى التأكد من تشغيل الموقع على خادم محلي (Local Server).</p>';
+                    '<p style="text-align:center; width:100%; grid-column: 1 / -1; color: red;">حدث خطأ في تحميل المنتجات! تأكد من وجود ملف products.json وتشغيل الموقع عبر خادم محلي (Local Server).</p>';
             }
         }
 
-        // عرض المنتجات
+        // عرض المنتجات في الصفحة
         function renderProducts() {
             const container = document.getElementById('products');
             
@@ -225,6 +227,7 @@
             window.open(whatsappUrl, '_blank');
         }
 
+        // بدء تحميل المنتجات عند فتح الصفحة
         loadProducts();
     </script>
 </body>
